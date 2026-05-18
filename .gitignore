@@ -1,0 +1,24 @@
+# Environment
+.env
+backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+
+# Node
+node_modules/
+dist/
+
+# Cache
+*.cache
+
+# Chroma
+chroma_db/
+
+# IDE
+.vscode/
+.idea/
